@@ -1,0 +1,16 @@
+🚀 Server running on http://localhost:3001
+❌ MongoDB Error (will keep running): Error: querySrv ENOTFOUND _mongodb._tcp.cluster0.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:293:17) {
+  errno: undefined,
+  code: 'ENOTFOUND',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.cluster0.mongodb.net'
+}
+GET /person error: MongooseError: Operation `people.find()` buffering timed out after 10000ms
+    at Timeout._onTimeout (/Users/g.shasivardhanreddy/Desktop/node-mongo-person/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:138:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at process.processTimers (node:internal/timers:549:7)
+POST /person error: MongooseError: Operation `people.insertOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (/Users/g.shasivardhanreddy/Desktop/node-mongo-person/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:138:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at process.processTimers (node:internal/timers:549:7)
